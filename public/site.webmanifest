@@ -1,0 +1,22 @@
+{
+  "name": "DreamDaiz - AI-Powered Creative Momentum Dashboard",
+  "short_name": "DreamDaiz",
+  "description": "Transform teams with AI intelligence. Unlock your team's hidden potential with advanced AI that analyzes patterns, predicts performance peaks, and creates the perfect conditions for breakthrough innovation.",
+  "icons": [
+    {
+      "src": "/images/fevicon.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "/images/fevicon.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ],
+  "theme_color": "#FF0B55",
+  "background_color": "#000000",
+  "display": "standalone",
+  "start_url": "/",
+  "scope": "/"
+}
